@@ -1,0 +1,363 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #030013;
+    background-image: url(img/backgroung.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: "Poppins", sans-serif;
+}
+
+button {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+p {
+    opacity: 0.7;
+}
+
+a {
+    color: white;
+    opacity: 0.7;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 1;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    padding: 4%;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 99;
+}
+
+
+header ul {
+    display: flex;
+    gap: 24px;
+    list-style-type: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 16px 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(20px);
+}
+
+.logotipo {
+    width: 60px;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 4%;
+}
+
+
+.secao1 {
+    justify-content: center;
+    align-items: center;
+}
+
+.secao1 h2{
+    font-size: 10vw;
+    color: #e600e6;
+}
+
+.conteudoPrincipal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.conteudoPrincipal h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 500;
+}
+.conteudoPrincipal .divBotoes {
+    display: flex;
+    gap: 20px;
+    margin-top: 28px;
+}
+
+.botaoPrimario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    padding: 16px 20px;
+    border-radius: 40px;
+    text-decoration: none;
+}
+
+.botaoSecundario {
+    padding: 16px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.tituloSecao {
+    font-size: 60px;
+    font-weight: 500;
+}
+
+.secao2 {
+    align-items: center;
+}
+
+.divCards {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px 0px 120px;
+} 
+
+.card {
+    width: 32%;
+    padding: 32px 20px;
+}
+
+.card h3 {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 20px 0px 4px;
+}
+
+.card img{
+    width: 50px;
+    height: 50px;
+    /*
+    Faz a imagem se ajustar dentro de 50px por 50px
+    mantendo sua proporção original, sem cortar ou deformar a imagem.
+    */
+    object-fit: contain;
+}
+
+.branco {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 32px 20px;
+}
+
+.divImagens {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 52px 0px 80px;
+    gap: 8px 0.5%;
+}
+
+.divImagens img {
+    width: 24.5%;
+    height: 310px;
+    object-fit: cover;
+
+
+    filter: saturate(0);
+
+    transition: all 0.3s;
+}
+
+.divImagens img:hover {
+    /*
+    Restaura a saturação normal
+    fazendo a imagem voltar a ficar colorida.
+    */
+    filter: saturate(1);
+}
+
+
+footer{
+    width: 100%;
+    padding: 50px 4% 20px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footerConteudo {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+
+.footerInfo {
+    width: 40%;
+}
+
+.logoFooter {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.footerInfo h3,
+.footerLinks h3,
+.footerContato h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.footerLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footerContato p {
+    margin-bottom: 8px;
+}
+
+.footerFinal {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footerFinal p {
+    font-size: 14px;
+}
+
+/* PÁGINA DE ORÇAMENTO */
+
+.paginaOrcamento {
+    min-height: 100vh; /* Ocupa no mínimo a altura da tela */
+    display: flex; /* Ativa o Flexbox */
+    flex-direction: column; /* Organiza os elementos verticalmente */
+    justify-content: center; /* Centraliza verticalmente */
+    align-items: center; /* Centraliza horizontalmente */
+    padding: 40px 20px; /* Espaçamento interno */
+}
+
+/* TÍTULO DA PÁGINA */
+
+.paginaOrcamento h1 {
+    font-size: 40px; /* Tamanho do título */
+    color: #e600e6; /* Cor roxa do projeto */
+    text-align: center; /* Centraliza o texto */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+/* TEXTO DE ORIENTAÇÃO */
+
+.paginaOrcamento p {
+    font-size: 16px; /* Tamanho do texto */
+    text-align: center; /* Centraliza o texto */
+    margin-bottom: 30px; /* Espaço abaixo do parágrafo */
+}
+
+/* FORMULÁRIO */
+
+.formOrcamento {
+    width: 100%; /* Ocupa a largura disponível */
+    max-width: 450px; /* Limita a largura do formulário */
+    display: flex; /* Ativa o Flexbox */
+    flex-direction: column; /* Organiza os campos verticalmente */
+    gap: 12px; /* Espaço entre os elementos */
+    padding: 30px; /* Espaçamento interno */
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 20px; /* Arredonda os cantos */
+}
+
+/* TEXTOS DOS CAMPOS */
+
+.formOrcamento label {
+    font-size: 15px; /* Tamanho do texto */
+    color: white; /* Cor dos textos */
+}
+
+/* CAMPOS DE ENTRADA E SELEÇÃO */
+
+.formOrcamento input,
+.formOrcamento select {
+    width: 100%; /* Ocupa toda a largura do formulário */
+    padding: 12px; /* Espaçamento interno */
+    border: none; /* Remove a borda padrão */
+    border-radius: 10px; /* Arredonda os cantos */
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white; /* Cor do texto */
+    font-family: "Poppins", sans-serif;
+    font-size: 14px; /* Tamanho da fonte */
+}
+
+/* OPÇÕES DA LISTA DE SERVIÇOS */
+
+.formOrcamento option {
+    background-color: #030013; /* Fundo escuro */
+    color: white; /* Texto branco */
+}
+
+/* DESTAQUE DO CAMPO SELECIONADO */
+
+.formOrcamento input:focus,
+.formOrcamento select:focus {
+    outline: 2px solid #e600e6;
+}
+
+/* BOTÃO ENVIAR */
+
+.botaoEnviar {
+    background-color: #e600e6; 
+    color: white; 
+    padding: 14px; /* Espaçamento interno */
+    margin-top: 15px; /* Espaço acima do botão */
+    cursor: pointer; /* Exibe a mãozinha */
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.botaoEnviar:hover {
+    background-color: #b800b8; /* Roxo mais escuro */
+    opacity: 1; /* Deixa o botão totalmente visível */
+}
+
+/* LINK VOLTAR AO INÍCIO */
+
+.botaoVoltar {
+    display: block; /* Permite ocupar a linha */
+    padding: 12px; /* Espaçamento interno */
+    color: white; /* Cor do texto */
+    text-align: center; /* Centraliza o texto */
+    text-decoration: none; /* Remove o sublinhado */
+    border-radius: 40px; /* Arredonda os cantos */
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s; /* Transição suave */
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.botaoVoltar:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    opacity: 1;
+}

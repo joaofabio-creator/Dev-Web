@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Orçamento</title>
+    <link rel ="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <main class="paginaOrcamento">
+        <h1>Solicitar Orçamento</h1>
+        <p>Preencha os dados abaixo para solicitar um orçamento.</p>
+
+        <form class="formOrcamento"
+        onsubmit="alert('Solicitação registrada com sucesso!'); return false">
+            <label for="nome" >Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" required><br>
+        
+
+        
+            <label for="e-mail">E-mail:</label>
+            <input type="text" id="e-mail" placeholder="Digite seu e-mail" required>
+        
+        
+            <label for="servico">Serviço desejado:</label>
+            <select id="servico" required>
+            <option value="">Selecione</option>
+            <option >Desenvolvimento Web</option>
+            <option >Desenvolvimento Mobile</option>
+            <option >Design UI/UX</option>
+            </select>
+        
+
+            <button type="submit" class="botaoEnviar">Enviar Solicitação</button>
+            
+            
+            <a href="Projeto Dev-web.html" class="botaoVoltar">Voltar ao início</a>
+        </form>
+    </main>
+</body>
+</html>

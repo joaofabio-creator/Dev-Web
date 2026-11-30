@@ -1,0 +1,245 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #030013;
+    background-image: url(img/backgroung.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: "Poppins", sans-serif;
+}
+
+button {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: all 0.3s;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+p {
+    opacity: 0.7;
+}
+
+a {
+    color: white;
+    opacity: 0.7;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 1;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    padding: 4%;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 99;
+}
+
+
+header ul {
+    display: flex;
+    gap: 24px;
+    list-style-type: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 16px 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(20px);
+}
+
+.logotipo {
+    width: 60px;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 4%;
+}
+
+
+.secao1 {
+    justify-content: center;
+    align-items: center;
+}
+
+.secao1 h2{
+    font-size: 10vw;
+    color: #006be6;
+}
+
+.conteudoPrincipal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.conteudoPrincipal h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 500;
+}
+.conteudoPrincipal .divBotoes {
+    display: flex;
+    gap: 30px;
+    margin-top: 28px;
+}
+
+.botaoPrimario {
+    background-color: rgba(255, 255, 255, 0.9);
+    gap: 12px;
+    padding: 6px 6px 6px 20px;
+}
+
+.botaoSecundario {
+    padding: 16px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.tituloSecao {
+    font-size: 60px;
+    font-weight: 500;
+}
+
+.secao2 {
+    align-items: center;
+}
+
+.divCards {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px 0px 120px;
+} 
+
+.card {
+    width: 32%;
+    padding: 32px 20px;
+}
+
+.card h3 {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 20px 0px 4px;
+}
+
+.card img{
+    width: 70px;
+    height: 70px;
+    /*
+    Faz a imagem se ajustar dentro de 50px por 50px
+    mantendo sua proporção original, sem cortar ou deformar a imagem.
+    */
+    object-fit: contain;
+}
+
+.branco {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 32px 20px;
+}
+
+.divImagens {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 52px 0px 80px;
+    gap: 8px 0.5%;
+}
+
+.divImagens img {
+    width: 24.5%;
+    height: 310px;
+    object-fit: cover;
+
+
+    filter: saturate(1);
+
+    transition: all 0.3s;
+}
+
+.divImagens img:hover {
+    /*
+    Restaura a saturação normal
+    fazendo a imagem voltar a ficar colorida.
+    */
+    filter: saturate(0);
+}
+
+
+footer{
+    width: 100%;
+    padding: 50px 4% 20px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footerConteudo {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+
+.footerInfo {
+    width: 40%;
+}
+
+.logoFooter {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.footerInfo h3,
+.footerLinks h3,
+.footerContato h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.footerLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footerContato p {
+    margin-bottom: 8px;
+}
+
+.footerFinal {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footerFinal p {
+    font-size: 14px;
+}
+
